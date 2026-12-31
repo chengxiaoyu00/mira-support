@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mira · Privacy Policy &amp; Subscription Terms</title>
+  <meta name="description" content="Mira Private Cinema for iPhone, iPad, and Apple TV — User Support &amp; Privacy Policy.">
+  <style>
+    :root {
+      --bg: #060e19;
+      --bg-glow: rgba(42, 216, 156, 0.14);
+      --surface: rgba(255, 255, 255, 0.045);
+      --surface-hover: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.11);
+      --accent: #4df0bd;
+      --accent-soft: rgba(77, 240, 189, 0.14);
+      --text: #e8f1ff;
+      --muted: #9eb1c9;
+      --ink: #06101b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(900px 480px at 50% -120px, var(--bg-glow), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.75 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 22px 96px;
+    }
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    nav.anchors {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    nav.anchors a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    nav.anchors a:hover,
+    nav.anchors a:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      outline: none;
+    }
+    .lang-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .lang-label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font: 500 13px/1.3 inherit;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover,
+    .lang-btn:focus-visible {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.28);
+      background: var(--surface-hover);
+      outline: none;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 700;
+    }
+    main section {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    main section:last-child {
+      border-bottom: none;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.3;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .card {
+      margin: 16px 0;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: #ffffff;
+    }
+    p {
+      margin: 0.55em 0;
+      color: var(--text);
+    }
+    p:first-of-type { margin-top: 0; }
+    p:last-of-type { margin-bottom: 0; }
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 4px;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(77, 240, 189, 0.25);
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <div class="brand" data-i18n="brand">MIRA / PRIVATE CINEMA</div>
+      </div>
+      <h1 data-i18n="heroTitle">Support &amp; Privacy Policy</h1>
+      <p class="subtitle" data-i18n="heroSubtitle">Private NAS cinema player for iPhone, iPad, and Apple TV. Zero account required, zero cross-app tracking.</p>
+      <nav class="anchors" aria-label="Sections">
+        <a href="#support" data-i18n="navSupport">User Support</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="#subscriptions" data-i18n="navSubs">Subscriptions &amp; Terms</a>
+        <a href="mailto:r23299116@gmail.com" data-i18n="navEmail">Email Support</a>
+        <a href="https://github.com/chengxiaoyu00/mira-support/issues/new" target="_blank" rel="noopener noreferrer" data-i18n="navIssues">Report an Issue</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <span class="lang-label" data-i18n="langLabel">Language:</span>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
+        <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">Deutsch</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">Français</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="privacy">
+        <h2 data-i18n="privacyHeading">Privacy Policy</h2>
+        <p class="meta" data-i18n="privacyMeta">Applies to Mira 1.2+ · Last updated December 31, 2026</p>
+        <div class="badges">
+          <span class="badge" data-i18n="b1">No Mira Account</span>
+          <span class="badge" data-i18n="b2">No Data Selling</span>
+          <span class="badge" data-i18n="b3">No Ad Tracking</span>
+          <span class="badge" data-i18n="b4">On-Device AI</span>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="p1Title">1. Local Library, Credentials &amp; On-Device AI</h3>
+          <p data-i18n="p1Body1">Mira uses Local Network access to discover and connect to the SMB servers you configure. Your NAS credentials are used solely to authenticate with your own server, and passwords or optional API tokens are stored securely in the Apple system Keychain.</p>
+          <p data-i18n="p1Body2">Your media library index, playback progress, preferences, artwork thumbnails, visual/audio fingerprints, and smart keyframe stills are stored locally on your device. File classification, on-device AI title disambiguation (including Apple FoundationModels on supported devices), visual quality checks, and personalized recommendations run entirely on-device—never sending your NAS paths, raw audio, or credentials to Mira servers. Mira does not operate a cloud media server, does not sell personal data, and does not track you across apps or websites.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="p2Title">2. Playback Cache, Viewing Preferences &amp; Local Network Features</h3>
+          <p data-i18n="p2Body1">When the optional playback cache is enabled, Mira temporarily stores encrypted video segments on your device using an ephemeral in-memory key that never leaves the current process and is never synced to NAS or iCloud. You can disable or clear it anytime in Settings → AI Library Center.</p>
+          <p data-i18n="p2Body2">Story recap stores recent frame thumbnails and corresponding subtitle snippets locally. Intro/outro detection stores visual and audio fingerprints without retaining raw audio. If personal skip learning is enabled, at most 160 anonymized episode skip events (90-day rolling window) are kept locally and can be disabled and cleared anytime in Viewing Preferences.</p>
+          <p data-i18n="p2Body3">Manual fingerprint sync writes only work IDs, durations, and fingerprints to the NAS folder you explicitly select (other users with access to that folder could read those files). Optional local-network features such as iPhone Super Remote and Family Vote Room communicate exclusively over your local network and never transmit NAS passwords; use them only on trusted networks.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="p3Title">3. Optional Online Metadata, Artwork &amp; Subtitle Requests</h3>
+          <p data-i18n="p3Body">When online metadata matching, public artwork lookup, or subtitle search is enabled, your device sends only the search query needed (such as title, year, season/episode number, language preference, media ID, and any optional service token you configured) to third-party services including Apple iTunes / Apple TV Catalogue, TVmaze, Bangumi, AniList, Douban, Wikipedia, OpenSubtitles, TMDB (when configured), and artwork hosts. Those providers receive standard network information (such as your IP address) and process requests under their own privacy policies. Mira never sends your NAS credentials or private file paths to these services.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="p4Title">4. iCloud Sync, Retention &amp; Your Controls</h3>
+          <p data-i18n="p4Body">Where supported and enabled, playback progress (up to 50 recent Continue Watching entries) may sync across your Apple devices through your personal Apple Account via iCloud. You can remove NAS sources, clear image or reference caches, turn off online matching, revoke Local Network permission in system Settings, or delete the app to erase local data. Removing a source never modifies or deletes your original NAS video files. Keychain and iCloud records are managed independently by Apple's operating system.</p>
+        </div>
+
+        <div class="card" id="subscriptions">
+          <h3 data-i18n="pSubTitle">5. In-App Purchases, Mira Pro Subscriptions &amp; Terms</h3>
+          <p data-i18n="pSubBody1">Mira offers optional Mira Pro auto-renewable subscriptions (Monthly and Annual, each including a 7-day free trial) and a one-time Lifetime non-consumable purchase across iPhone, iPad, and Apple TV. Payment is charged to your Apple Account at confirmation of purchase (or at the end of the 7-day free trial if not canceled).</p>
+          <p data-i18n="pSubBody2">Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within 24 hours prior to the end of the current period. You can manage or cancel your subscription anytime in Settings → Apple Account → Subscriptions. Lifetime is a one-time purchase with no recurring charges.</p>
+          <p data-i18n="pSubBody3">Purchase entitlements and legacy paid-upfront access (v1.0–1.1.5) are verified entirely on-device via Apple StoreKit 2. Mira never collects your payment card information or Apple Account credentials and operates no billing server. You can restore purchases anytime inside Mira; billing and refunds are handled directly by Apple at <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>. Use of Mira is governed by the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="p5Title">6. Website Hosting &amp; Contact</h3>
+          <p data-i18n="p5Body">This support site is hosted on GitHub Pages and uses no third-party analytics or advertising trackers. Visiting this site or submitting public issues is subject to the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>. For any privacy inquiry or data deletion question, contact us at <a href="mailto:r23299116@gmail.com">r23299116@gmail.com</a>. Policy updates will be published on this page.</p>
+        </div>
+      </section>
+
+      <section id="support">
+        <h2 data-i18n="supportHeading">User Support</h2>
+        <p class="meta" data-i18n="supportIntro">Mira runs on iPhone, iPad, and Apple TV. It streams videos directly from SMB/NAS shares that you own or have permission to access. Mira does not host media, provide video streams, or require creating a Mira account.</p>
+
+        <div class="card">
+          <h3 data-i18n="s1Title">Can't find your shared folder?</h3>
+          <p data-i18n="s1Body">Allow Local Network access when prompted and make sure SMB sharing is enabled on your NAS or computer. Enter the server address, sign in with a read-enabled NAS account, and select the share and folder to scan.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="s2Title">Playback buffering or stuttering</h3>
+          <p data-i18n="s2Body">Tap or select the statistics icon in the player to view real-time SMB receive rate, forward buffer, and dropped frames. A temporary 0 Mbps receive rate is normal once the forward buffer is full. If the buffer continuously drops, check your NAS upload bandwidth and Wi-Fi/Ethernet link.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="s3Title">Fixing missing posters or mismatched titles</h3>
+          <p data-i18n="s3Body">Mira supports local NAS posters/NFO files, an offline title catalogue, and zero-key multi-source artwork search. To fix any single title, long-press a poster card or open the detail page and choose "Fix Artwork &amp; Match". You can also run one-tap AI artwork repair inside Settings → AI Library Center.</p>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="s4Title">Contact support</h3>
+          <p data-i18n="s4Body">For private inquiries, purchase assistance, or privacy requests, email <a href="mailto:r23299116@gmail.com">r23299116@gmail.com</a>. For public bug reports or feature requests, open a ticket on <a href="https://github.com/chengxiaoyu00/mira-support/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> with your OS version, Mira version, device model, and steps to reproduce. Never post passwords, API keys, NAS addresses, or unredacted screenshots publicly.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span data-i18n="footerCopy">© 2026 Mira Private Cinema</span>
+      <span><a href="mailto:r23299116@gmail.com">r23299116@gmail.com</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const EMAIL_LINK = '<a href="mailto:r23299116@gmail.com">r23299116@gmail.com</a>';
+      const ISSUES_LINK = '<a href="https://github.com/chengxiaoyu00/mira-support/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>';
+      const GH_PRIVACY = '<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>';
+      const EULA_LINK = '<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>';
+      const REFUND_LINK = '<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>';
+
+      const T = {
+        en: {
+          title: "Mira · Support & Privacy Policy",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "Support & Privacy Policy",
+          heroSubtitle: "Private NAS cinema player for iPhone, iPad, and Apple TV. Zero account required, zero cross-app tracking.",
+          navSupport: "User Support",
+          navPrivacy: "Privacy Policy",
+          navEmail: "Email Support",
+          navIssues: "Report an Issue",
+          langLabel: "Language:",
+          supportHeading: "User Support",
+          supportIntro: "Mira runs on iPhone, iPad, and Apple TV. It streams videos directly from SMB/NAS shares that you own or have permission to access. Mira does not host media, provide video streams, or require creating a Mira account.",
+          s1Title: "Can't find your shared folder?",
+          s1Body: "Allow Local Network access when prompted and make sure SMB sharing is enabled on your NAS or computer. Enter the server address, sign in with a read-enabled NAS account, and select the share and folder to scan.",
+          s2Title: "Playback buffering or stuttering",
+          s2Body: "Tap or select the statistics icon in the player to view real-time SMB receive rate, forward buffer, and dropped frames. A temporary 0 Mbps receive rate is normal once the forward buffer is full. If the buffer continuously drops, check your NAS upload bandwidth and Wi-Fi/Ethernet link.",
+          s3Title: "Fixing missing posters or mismatched titles",
+          s3Body: "Mira supports local NAS posters/NFO files, an offline title catalogue, and zero-key multi-source artwork search. To fix any single title, long-press a poster card or open the detail page and choose \"Fix Artwork & Match\". You can also run one-tap AI artwork repair inside Settings → AI Library Center.",
+          s4Title: "Contact support",
+          s4Body: "For private inquiries, purchase assistance, or privacy requests, email " + EMAIL_LINK + ". For public bug reports or feature requests, open a ticket on " + ISSUES_LINK + " with your OS version, Mira version, device model, and steps to reproduce. Never post passwords, API keys, NAS addresses, or unredacted screenshots publicly.",
+          privacyHeading: "Privacy Policy",
+          privacyMeta: "Applies to Mira 1.2+ · Last updated December 31, 2026",
+          b1: "No Mira Account",
+          b2: "No Data Selling",
+          b3: "No Ad Tracking",
+          b4: "On-Device AI",
+          p1Title: "1. Local Library, Credentials & On-Device AI",
+          p1Body1: "Mira uses Local Network access to discover and connect to the SMB servers you configure. Your NAS credentials are used solely to authenticate with your own server, and passwords or optional API tokens are stored securely in the Apple system Keychain.",
+          p1Body2: "Your media library index, playback progress, preferences, artwork thumbnails, visual/audio fingerprints, and smart keyframe stills are stored locally on your device. File classification, on-device AI title disambiguation (including Apple FoundationModels on supported devices), visual quality checks, and personalized recommendations run entirely on-device—never sending your NAS paths, raw audio, or credentials to Mira servers. Mira does not operate a cloud media server, does not sell personal data, and does not track you across apps or websites.",
+          p2Title: "2. Playback Cache, Viewing Preferences & Local Network Features",
+          p2Body1: "When the optional playback cache is enabled, Mira temporarily stores encrypted video segments on your device using an ephemeral in-memory key that never leaves the current process and is never synced to NAS or iCloud. You can disable or clear it anytime in Settings → AI Library Center.",
+          p2Body2: "Story recap stores recent frame thumbnails and corresponding subtitle snippets locally. Intro/outro detection stores visual and audio fingerprints without retaining raw audio. If personal skip learning is enabled, at most 160 anonymized episode skip events (90-day rolling window) are kept locally and can be disabled and cleared anytime in Viewing Preferences.",
+          p2Body3: "Manual fingerprint sync writes only work IDs, durations, and fingerprints to the NAS folder you explicitly select (other users with access to that folder could read those files). Optional local-network features such as iPhone Super Remote and Family Vote Room communicate exclusively over your local network and never transmit NAS passwords; use them only on trusted networks.",
+          p3Title: "3. Optional Online Metadata, Artwork & Subtitle Requests",
+          p3Body: "When online metadata matching, public artwork lookup, or subtitle search is enabled, your device sends only the search query needed (such as title, year, season/episode number, language preference, media ID, and any optional service token you configured) to third-party services including Apple iTunes / Apple TV Catalogue, TVmaze, Bangumi, AniList, Douban, Wikipedia, OpenSubtitles, TMDB (when configured), and artwork hosts. Those providers receive standard network information (such as your IP address) and process requests under their own privacy policies. Mira never sends your NAS credentials or private file paths to these services.",
+          p4Title: "4. iCloud Sync, Retention & Your Controls",
+          p4Body: "Where supported and enabled, playback progress (up to 50 recent Continue Watching entries) may sync across your Apple devices through your personal Apple Account via iCloud. You can remove NAS sources, clear image or reference caches, turn off online matching, revoke Local Network permission in system Settings, or delete the app to erase local data. Removing a source never modifies or deletes your original NAS video files. Keychain and iCloud records are managed independently by Apple's operating system.",
+          navSubs: "Subscriptions & Terms",
+          pSubTitle: "5. In-App Purchases, Mira Pro Subscriptions & Terms",
+          pSubBody1: "Mira offers optional Mira Pro auto-renewable subscriptions (Monthly and Annual, each including a 7-day free trial) and a one-time Lifetime non-consumable purchase across iPhone, iPad, and Apple TV. Payment is charged to your Apple Account at confirmation of purchase (or at the end of the 7-day free trial if not canceled).",
+          pSubBody2: "Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within 24 hours prior to the end of the current period. You can manage or cancel your subscription anytime in Settings → Apple Account → Subscriptions. Lifetime is a one-time purchase with no recurring charges.",
+          pSubBody3: "Purchase entitlements and legacy paid-upfront access (v1.0–1.1.5) are verified entirely on-device via Apple StoreKit 2. Mira never collects your payment card information or Apple Account credentials and operates no billing server. You can restore purchases anytime inside Mira; billing and refunds are handled directly by Apple at " + REFUND_LINK + ". Use of Mira is governed by the " + EULA_LINK + ".",
+          p5Title: "6. Website Hosting & Contact",
+          p5Body: "This support site is hosted on GitHub Pages and uses no third-party analytics or advertising trackers. Visiting this site or submitting public issues is subject to the " + GH_PRIVACY + ". For any privacy inquiry or data deletion question, contact us at " + EMAIL_LINK + ". Policy updates will be published on this page.",
+          footerCopy: "© 2026 Mira Private Cinema"
+        },
+        "zh-Hans": {
+          title: "Mira · 用户支持与隐私政策",
+          brand: "MIRA / NAS 私人影院",
+          heroTitle: "用户支持与隐私政策",
+          heroSubtitle: "适用于 iPhone、iPad 和 Apple TV 的私人 NAS 影院播放器。无需注册账号，无跨应用广告追踪。",
+          navSupport: "用户支持",
+          navPrivacy: "隐私政策",
+          navEmail: "邮件联系",
+          navIssues: "反馈问题",
+          langLabel: "语言：",
+          supportHeading: "用户支持",
+          supportIntro: "Mira 适用于 iPhone、iPad 和 Apple TV，直接播放你有权访问的 SMB/NAS 共享中的视频。Mira 不提供片源、不托管影片，也无需创建 Mira 账户。",
+          s1Title: "找不到共享文件夹？",
+          s1Body: "请在系统弹窗中允许本地网络权限，并确认 NAS 或电脑已开启 SMB 共享。输入服务器地址、使用具备读取权限的 NAS 账号登录，选择共享与目录完成扫描即可进入媒体库。",
+          s2Title: "播放缓冲或卡顿",
+          s2Body: "在播放器中点击柱状图图标可查看实时 SMB 接收速率、前向缓冲和丢帧情况。前向缓冲已满时，接收速率暂时为 0 Mbps 属于正常现象；若缓冲持续下降，请检查 NAS 上行带宽与局域网/Wi-Fi 连接。",
+          s3Title: "修复缺失海报或识别偏差",
+          s3Body: "Mira 支持本地 NAS 海报/NFO、离线片名库与免密钥多源封面搜索。长按任意海报卡片或在详情页点击「修复封面与识别」即可即时换图；也可在 设置 → AI 媒体库管理中心 使用「一键 AI 补全缺失封面」。",
+          s4Title: "联系支持",
+          s4Body: "涉及个人咨询、购买权益或隐私请求请发邮件至 " + EMAIL_LINK + "。公开问题反馈或建议请前往 " + ISSUES_LINK + "，附上系统版本、Mira 版本、设备型号与复现步骤。请勿在公开页面贴出密码、密钥、NAS 地址或未打码截图。",
+          privacyHeading: "隐私政策",
+          privacyMeta: "适用于 Mira 1.2+ · 更新日期：2026 年 12 月 31 日",
+          b1: "无需注册账号",
+          b2: "不出售个人数据",
+          b3: "无跨应用追踪",
+          b4: "端侧 AI 处理",
+          p1Title: "1. 本地媒体库、凭据与端侧 AI",
+          p1Body1: "Mira 使用本地网络权限发现并连接你指定的 SMB 服务器。NAS 登录信息仅用于向你的服务器验证权限；密码与可选 API 凭据保存在 Apple 系统钥匙串中。",
+          p1Body2: "媒体索引、播放进度、偏好设置、海报缩略图、音视频指纹和智能关键帧剧照均保存在本机。文件分类、端侧 AI 片名消歧（含受支持设备上的 Apple FoundationModels）、视觉质量检测与个性化推荐全部在设备端完成，绝不向 Mira 服务器发送 NAS 路径、原始音频或账号密码。Mira 不运营云端片库，不出售个人数据，也不进行跨应用或跨站追踪。",
+          p2Title: "2. 播放缓存、观影偏好与局域网功能",
+          p2Body1: "开启可选播放缓存时，Mira 会使用仅存于当前进程内存的临时密钥加密保存视频片段，不参与 NAS 或 iCloud 同步，可随时在 设置 → AI 媒体库管理中心 关闭或清除。",
+          p2Body2: "剧情回顾仅在本机保存近期画面缩略图及对应字幕片段；片头片尾检测仅保存音视频指纹而不保留原始音频。开启个人快进学习后，仅在本机保留最多 160 条匿名化记录（近 90 天窗口），可随时在观影偏好中关闭并清除。",
+          p2Body3: "手动同步指纹仅将作品编号、时长与指纹写入你明确选择的 NAS 目录（可访问该目录的其他人可能读取）。iPhone 超级遥控器与家庭投票室仅在局域网内通信，不传输 NAS 密码，请在可信网络中使用。",
+          p3Title: "3. 可选联网元数据、海报与字幕请求",
+          p3Body: "启用在线匹配、公开海报检索或字幕搜索时，设备仅发送查询所需的片名、年份、季集号、语言偏好、媒体标识及你自行配置的服务凭据，至 Apple iTunes / Apple 影视库、TVmaze、Bangumi、AniList、豆瓣、维基百科、OpenSubtitles、TMDB（若已配置）及图片托管方。上述服务可接收到 IP 等常规网络信息并按各自隐私政策处理，绝不会收到你的 NAS 密码或私有文件路径。",
+          p4Title: "4. iCloud 同步、留存与用户控制",
+          p4Body: "在支持并开启 iCloud 同步的情况下，播放进度（最多 50 条近期继续观看记录）可通过你的 Apple 账户在个人设备间同步。你可随时在设置中移除来源、清理图片与参考缓存、关闭在线匹配、在系统设置中撤销本地网络权限或卸载应用清除本地数据。移除来源不会修改或删除 NAS 原始视频文件。钥匙串与 iCloud 数据由系统独立管理。",
+          navSubs: "订阅与条款",
+          pSubTitle: "5. 应用内购买、Mira Pro 订阅与使用条款",
+          pSubBody1: "Mira 提供可选的 Mira Pro 自动续期订阅（月付、年付，均含 7 天免费试用）以及一次性终身买断（非消耗型项目），权益通用 iPhone、iPad 与 Apple TV。费用将在确认购买（或 7 天免费试用结束且未取消）时从你的 Apple 账户中扣除。",
+          pSubBody2: "除非在当前订阅周期结束前至少 24 小时关闭自动续期，否则订阅将自动续订，并在周期结束前 24 小时内向你的 Apple 账户扣款。你可随时前往系统「设置 → Apple 账户 → 订阅」管理或取消订阅；终身买断为一次性付费，不会自动续费。",
+          pSubBody3: "购买权益及早期付费买断老用户（v1.0–1.1.5）的永久 Mira Pro 权限均完全在设备本地通过 Apple StoreKit 2 验证。Mira 不收集你的银行卡或 Apple 账户凭证，也不设独立计费服务器。你可随时在应用内点击「恢复购买」；扣款与退款均由 Apple 通过 " + REFUND_LINK + " 处理。使用条款适用 " + EULA_LINK + "。",
+          p5Title: "6. 网站托管与联系方式",
+          p5Body: "本支持页托管于 GitHub Pages，不包含任何第三方统计或广告追踪脚本。访问本站或提交公开反馈适用 " + GH_PRIVACY + "。如有任何隐私咨询或数据删除请求，请邮件联系 " + EMAIL_LINK + "。政策更新将在本页公布。",
+          footerCopy: "© 2026 Mira NAS 私人影院"
+        },
+        "zh-Hant": {
+          title: "Mira · 用戶支援與隱私權政策",
+          brand: "MIRA / NAS 私人影院",
+          heroTitle: "用戶支援與隱私權政策",
+          heroSubtitle: "專為 iPhone、iPad 與 Apple TV 打造的私人 NAS 影院播放器。無需註冊帳號，零跨 App 廣告追蹤。",
+          navSupport: "用戶支援",
+          navPrivacy: "隱私權政策",
+          navEmail: "電子郵件支援",
+          navIssues: "回報問題",
+          langLabel: "語言：",
+          supportHeading: "用戶支援",
+          supportIntro: "Mira 適用於 iPhone、iPad 與 Apple TV，直接串流播放你有權存取的 SMB/NAS 共享影片。Mira 不提供片源，也無需建立 Mira 帳戶。",
+          s1Title: "找不到共享資料夾？",
+          s1Body: "請允許「區域網路」權限，並確認 NAS 已啟用 SMB 共享。輸入伺服器位址並以具讀取權限的 NAS 帳號登入，選擇共享資料夾完成掃描即可開始播放。",
+          s2Title: "播放緩衝或卡頓",
+          s2Body: "在播放器中開啟統計圖示即可檢視即時 SMB 接收速率、前向緩衝與掉幀。緩衝充足時速率暫時為 0 Mbps 屬正常現象；若緩衝持續下降，請檢查 NAS 上行頻寬與網路連線。",
+          s3Title: "修復缺少海報或辨識錯誤",
+          s3Body: "Mira 支援本機 NAS 海報/NFO、離線片名庫與免金鑰多源封面檢索。長按任意海報卡片或於詳情頁選擇「修復封面與識別」即可快速更換；亦可於 設定 → AI 媒體庫管理中心 執行一鍵 AI 補全。",
+          s4Title: "聯絡支援",
+          s4Body: "私人洽詢、購買協助或隱私請求請寄信至 " + EMAIL_LINK + "；公開錯誤回報請至 " + ISSUES_LINK + " 附上系統版本、Mira 版本、裝置型號與重現步驟。請勿公開張貼密碼、金鑰或 NAS 位址。",
+          privacyHeading: "隱私權政策",
+          privacyMeta: "適用於 Mira 1.2+ · 最後更新：2026 年 12 月 31 日",
+          b1: "無需 Mira 帳號",
+          b2: "不出售個人資料",
+          b3: "無廣告追蹤",
+          b4: "端側 AI 處理",
+          p1Title: "1. 本機媒體庫、憑證與端側 AI",
+          p1Body1: "Mira 使用區域網路權限探索並連線你指定的 SMB 伺服器。NAS 登入憑證僅用於驗證你的伺服器，密碼與選用 API 金鑰皆安全儲存於 Apple 系統鑰匙圈。",
+          p1Body2: "媒體索引、播放進度、偏好設定、海報縮圖、影音指紋與智慧劇照均儲存於裝置本機。檔案分類、端側 AI 片名消歧（含支援裝置上的 Apple FoundationModels）、視覺品管與個人推薦皆於本機完成，絕不上傳 NAS 路徑、原始音訊或密碼。Mira 不營運雲端片庫，不出售個人資料，亦不進行跨 App 追蹤。",
+          p2Title: "2. 播放快取、觀影偏好與區域網路功能",
+          p2Body1: "啟用選用播放快取時，裝置會以僅存在當前行程記憶體中的暫時金鑰加密儲存影片片段，不參與 NAS 或 iCloud 同步，隨時可於 AI 媒體庫管理中心關閉或清除。",
+          p2Body2: "劇情回顧僅於本機儲存近期畫面縮圖與字幕片段；片頭片尾偵測僅保留影音指紋而非原始音訊。個人快進學習最多於本機保留 160 筆匿名紀錄（90 天內），隨時可關閉並清除。",
+          p2Body3: "手動指紋同步僅將作品編號、時長與指紋寫入你選擇的 NAS 資料夾。iPhone 超級遙控器與家庭投票室僅於區域網路內通訊，不傳送 NAS 密碼，請僅於可信網路中使用。",
+          p3Title: "3. 選用線上中繼資料、海報與字幕請求",
+          p3Body: "啟用線上比對、公開海報或字幕搜尋時，裝置僅發送查詢所需之片名、年份、集數、語言偏好、媒體識別與你設定的服務憑證至 Apple iTunes / Apple 影視庫、TVmaze、Bangumi、AniList、豆瓣、維基百科、OpenSubtitles、TMDB（若已設定）與圖片主機。這些服務會依其隱私權政策處理連線資訊（如 IP），絕不會收到你的 NAS 密碼或私有路徑。",
+          p4Title: "4. iCloud 同步、保存與控制權",
+          p4Body: "在支援並啟用 iCloud 同步時，播放進度（最多 50 筆繼續觀看紀錄）可透過你的 Apple 帳號同步。你可隨時移除來源、清除快取、關閉線上服務、撤銷區域網路權限或移除 App。移除來源絕不會刪除 NAS 原始影片。",
+          navSubs: "訂閱與條款",
+          pSubTitle: "5. App 內購買、Mira Pro 訂閱與使用條款",
+          pSubBody1: "Mira 提供選用的 Mira Pro 自動續期訂閱（月付、年付，皆含 7 天免費試用）以及一次性終身買斷，權益通用於 iPhone、iPad 與 Apple TV。費用將於確認購買（或 7 天試用結束且未取消）時自你的 Apple 帳號扣款。",
+          pSubBody2: "除非於目前訂閱週期結束前至少 24 小時關閉自動續訂，否則訂閱將自動續期並於到期前 24 小時內扣款。你可隨時在系統「設定 → Apple 帳號 → 訂閱項目」中管理或取消訂閱；終身買斷為一次性付費，無後續續費。",
+          pSubBody3: "購買權益與早期付費老用戶（v1.0–1.1.5）的永久 Mira Pro 權限皆透過 Apple StoreKit 2 於裝置本地驗證。Mira 不收集支付卡資料或 Apple 帳號憑證，亦無外部計費伺服器。帳務與退款由 Apple 於 " + REFUND_LINK + " 處理。使用條款適用 " + EULA_LINK + "。",
+          p5Title: "6. 網站託管與聯絡方式",
+          p5Body: "本網站託管於 GitHub Pages，不使用第三方分析或廣告追蹤。瀏覽本站或提交公開議題適用 " + GH_PRIVACY + "。隱私疑問請聯繫 " + EMAIL_LINK + "。政策更新將於本頁公告。",
+          footerCopy: "© 2026 Mira NAS 私人影院"
+        },
+        ja: {
+          title: "Mira · サポート＆プライバシーポリシー",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "サポート＆プライバシーポリシー",
+          heroSubtitle: "iPhone・iPad・Apple TV 向けプライベート NAS シネマプレーヤー。アカウント登録不要・アプリ間トラッキングなし。",
+          navSupport: "サポート",
+          navPrivacy: "プライバシーポリシー",
+          navEmail: "メールで問い合わせ",
+          navIssues: "不具合を報告",
+          langLabel: "言語：",
+          supportHeading: "ユーザーサポート",
+          supportIntro: "Mira は iPhone、iPad、Apple TV に対応し、お客様がアクセス権を持つ SMB/NAS 共有上の動画を直接再生します。動画配信やクラウド保管は行わず、Mira アカウントの作成も不要です。",
+          s1Title: "共有フォルダが見つからない場合",
+          s1Body: "システム画面で「ローカルネットワーク」へのアクセスを許可し、NAS 側で SMB 共有が有効になっているかご確認ください。サーバーアドレスと読み取り権限のあるアカウントを入力し、フォルダを選択してスキャンします。",
+          s2Title: "再生が途切れる・バッファリングが多い場合",
+          s2Body: "プレーヤー内の統計アイコンから SMB 受信速度・先読みバッファ・ドロップフレームを確認できます。先読みバッファが十分な場合、一時的に 0 Mbps になるのは正常です。バッファが減り続ける場合は NAS やネットワーク帯域をご確認ください。",
+          s3Title: "ポスターが表示されない・作品名が誤認識される場合",
+          s3Body: "ローカルのポスター/NFO、オフライン作品辞書、APIキー不要のマルチソース検索に対応しています。ポスターを長押しするか詳細画面の「ポスターと一致情報を修正」から変更でき、設定 → AI ライブラリセンターから一括 AI 修復も行えます。",
+          s4Title: "お問い合わせ",
+          s4Body: "個別のサポート・購入に関するお問い合わせ・プライバシー申請は " + EMAIL_LINK + " までご連絡ください。公開の不具合報告やご要望は OS バージョン・Mira バージョン・端末モデル・再現手順を添えて " + ISSUES_LINK + " へ投稿してください。パスワード・API キー・NAS アドレスは公開しないでください。",
+          privacyHeading: "プライバシーポリシー",
+          privacyMeta: "対象：Mira 1.2 以降 · 最終更新日：2026 年 12 月 31 日",
+          b1: "アカウント不要",
+          b2: "個人データの販売なし",
+          b3: "広告トラッキングなし",
+          b4: "オンデバイス AI",
+          p1Title: "1. ローカルライブラリ・認証情報・オンデバイス AI",
+          p1Body1: "Mira は指定された SMB サーバーの検出と接続にローカルネットワーク権限を使用します。認証情報はお客様の NAS へのログインのみに利用され、パスワードや任意の API トークンは Apple キーチェーンに安全に保存されます。",
+          p1Body2: "メディア索引、視聴履歴、設定、サムネイル、映像・音声フィンガープリント、スマート静止画はすべて端末内に保存されます。ファイル分類、オンデバイス AI タイトル補正（対応端末の Apple FoundationModels を含む）、画質チェック、おすすめ計算は端末内で完結し、NAS パスや認証情報、生音声を外部送信することはありません。Mira は個人データの販売やアプリ間トラッキングを行いません。",
+          p2Title: "2. 再生キャッシュ・視聴設定・ローカルネットワーク機能",
+          p2Body1: "任意の再生キャッシュを有効にすると、現在のプロセス内のみに保持される一時鍵で暗号化された動画チャンクを端末に保存します（NAS・iCloud 同期対象外）。設定 → AI ライブラリセンターからいつでも無効化・削除できます。",
+          p2Body2: "あらすじ振り返りは直近のサムネイルと字幕断片を端末内に保存します。OP/ED 検出は生音声を保存せずフィンガープリントのみ保持します。スキップ学習は匿名化された最大 160 件（直近 90 日）のみを端末内に記録し、視聴設定からいつでも消去可能です。",
+          p2Body3: "手動フィンガープリント同期は、指定した NAS フォルダに作品 ID・再生時間・指紋のみを書き出します。iPhone スーパーリモコンや家族投票ルームはローカルネットワーク内のみで通信し、NAS パスワードは送信しません。",
+          p3Title: "3. 任意のオンラインメタデータ・ポスター・字幕取得",
+          p3Body: "オンライン一致・ポスター検索・字幕検索が有効な場合、検索に必要な情報（作品名、公開年、話数、言語設定、作品 ID、設定済みのサービス用トークン）のみを Apple iTunes / Apple TV カタログ、TVmaze、Bangumi、AniList、豆瓣、Wikipedia、OpenSubtitles、TMDB（設定時）および画像ホストへ送信します。各サービスは IP アドレス等の通信情報を各自のポリシーに従って処理しますが、NAS のパスワードやファイルパスが送信されることはありません。",
+          p4Title: "4. iCloud 同期・保持期間・ユーザーの管理権限",
+          p4Body: "対応環境で iCloud 同期が有効な場合、再生進捗（最大 50 件の続きから再生）がお客様の Apple Account 経由で同期されます。設定画面からソースの削除、キャッシュ消去、オンライン検索の無効化ができ、ソースを削除しても NAS 上の元ファイルは変更・削除されません。",
+          navSubs: "サブスクリプションと規約",
+          pSubTitle: "5. アプリ内課金・Mira Pro サブスクリプションと利用規約",
+          pSubBody1: "Mira では、任意の Mira Pro 自動更新サブスクリプション（月額・年額、いずれも7日間無料トライアル付き）および買い切り型のライフタイム版を提供しています。お支払いは購入確定時（または7日間無料トライアル終了時）に Apple Account へ請求されます。",
+          pSubBody2: "現在の期間終了の24時間前までに自動更新をオフにしない限り、サブスクリプションは自動的に更新され、期間終了前24時間以内に更新料金が請求されます。管理・解約はいつでも「設定 → Apple Account → サブスクリプション」から行えます。ライフタイム版は1回限りの購入で自動更新はありません。",
+          pSubBody3: "購入状況および従来の有料購入ユーザー（v1.0–1.1.5）の永久 Mira Pro 権限は、Apple StoreKit 2 を用いて端末内で検証されます。Mira は決済情報や Apple Account の認証情報を収集せず、独自の課金サーバーも運用しません。返金手続きは Apple（" + REFUND_LINK + "）にて承ります。利用規約は " + EULA_LINK + " に準拠します。",
+          p5Title: "6. ウェブサイトと連絡先",
+          p5Body: "本サイトは GitHub Pages でホストされており、第三者のアクセス解析や広告トラッカーを使用していません。閲覧および公開 Issue の投稿には " + GH_PRIVACY + " が適用されます。プライバシーに関するお問い合わせは " + EMAIL_LINK + " までご連絡ください。",
+          footerCopy: "© 2026 Mira Private Cinema"
+        },
+        de: {
+          title: "Mira · Support & Datenschutzerklärung",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "Support & Datenschutzerklärung",
+          heroSubtitle: "Privater NAS-Kinoplayer für iPhone, iPad und Apple TV. Kein Konto erforderlich, kein App-übergreifendes Tracking.",
+          navSupport: "Support",
+          navPrivacy: "Datenschutz",
+          navEmail: "E-Mail-Support",
+          navIssues: "Problem melden",
+          langLabel: "Sprache:",
+          supportHeading: "Benutzer-Support",
+          supportIntro: "Mira läuft auf iPhone, iPad und Apple TV und streamt Videos direkt von SMB-/NAS-Freigaben, auf die du Zugriff hast. Mira hostet keine Inhalte und erfordert kein Mira-Konto.",
+          s1Title: "Freigegebener Ordner wird nicht gefunden?",
+          s1Body: "Erlaube den Zugriff auf das lokale Netzwerk und stelle sicher, dass SMB auf deinem NAS aktiviert ist. Gib die Serveradresse ein, melde dich mit einem leseberechtigten NAS-Konto an und wähle den gewünschten Ordner zum Scannen.",
+          s2Title: "Pufferung oder Ruckeln bei der Wiedergabe",
+          s2Body: "Öffne im Player das Statistik-Symbol, um SMB-Empfangsrate, Vorlaufpuffer und verworfene Frames zu prüfen. 0 Mbit/s bei vollem Puffer ist normal. Sinkt der Puffer dauerhaft, überprüfe NAS-Bandbreite und WLAN/Ethernet-Verbindung.",
+          s3Title: "Fehlende Poster oder falsche Zuordnung beheben",
+          s3Body: "Mira unterstützt lokale NAS-Poster/NFO-Dateien, einen Offline-Filmkatalog sowie Cover-Suche ohne API-Key. Halte eine Posterkarte gedrückt oder wähle in den Details „Cover & Zuordnung korrigieren“. In Einstellungen → KI-Mediathek steht zudem die Ein-Klick-KI-Reparatur bereit.",
+          s4Title: "Support kontaktieren",
+          s4Body: "Für persönliche Anfragen, Kaufhilfe oder Datenschutzanliegen schreibe an " + EMAIL_LINK + ". Für öffentliche Fehlerberichte nutze " + ISSUES_LINK + " mit OS-Version, Mira-Version, Gerätemodell und Schritten zur Reproduktion. Teile niemals Passwörter, API-Schlüssel oder NAS-Adressen öffentlich.",
+          privacyHeading: "Datenschutzerklärung",
+          privacyMeta: "Gilt für Mira 1.2+ · Aktualisiert am 31. Dezember 2026",
+          b1: "Kein Mira-Konto",
+          b2: "Kein Datenverkauf",
+          b3: "Kein Werbe-Tracking",
+          b4: "On-Device-KI",
+          p1Title: "1. Lokale Mediathek, Zugangsdaten & On-Device-KI",
+          p1Body1: "Mira nutzt den Zugriff auf das lokale Netzwerk, um deine konfigurierten SMB-Server zu finden und zu verbinden. NAS-Zugangsdaten dienen ausschließlich der Anmeldung an deinem Server; Passwörter und optionale API-Tokens werden sicher im Apple-Schlüsselbund gespeichert.",
+          p1Body2: "Medienindex, Wiedergabefortschritt, Einstellungen, Vorschaubilder, Video-/Audio-Fingerabdrücke und intelligente Standbilder verbleiben lokal auf deinem Gerät. Dateiklassifizierung, On-Device-KI-Titelbereinigung (inkl. Apple FoundationModels auf unterstützten Geräten), Bildqualitätsprüfung und Empfehlungen laufen vollständig lokal — ohne NAS-Pfade, Roh-Audio oder Zugangsdaten an Mira zu senden. Mira verkauft keine personenbezogenen Daten und betreibt kein Tracking.",
+          p2Title: "2. Wiedergabecache, Sehgewohnheiten & LAN-Funktionen",
+          p2Body1: "Der optionale Wiedergabecache speichert verschlüsselte Videosegmente mit einem flüchtigen Sitzungsschlüssel nur im Speicher des laufenden Prozesses (keine NAS- oder iCloud-Synchronisation) und lässt sich jederzeit deaktivieren oder löschen.",
+          p2Body2: "Rückblicke speichern aktuelle Bildausschnitte und Untertitelzeilen lokal. Intro-/Outro-Erkennung nutzt Fingerabdrücke ohne Roh-Audio. Optionales Überspring-Lernen speichert maximal 160 anonymisierte Einträge (90 Tage) lokal und kann jederzeit gelöscht werden.",
+          p2Body3: "Die manuelle Fingerabdruck-Synchronisation schreibt nur Werk-IDs, Laufzeiten und Fingerabdrücke in deinen gewählten NAS-Ordner. iPhone Super Remote und Familien-Abstimmung kommunizieren ausschließlich im lokalen Netzwerk und übertragen niemals NAS-Passwörter.",
+          p3Title: "3. Optionale Online-Metadaten, Poster & Untertitel",
+          p3Body: "Bei aktivierter Online-Suche sendet dein Gerät nur die erforderlichen Suchbegriffe (Titel, Jahr, Staffel/Episode, Sprache, Medien-ID sowie ggf. dein eigener Dienst-Token) an Dienste wie Apple iTunes / Apple TV Katalog, TVmaze, Bangumi, AniList, Douban, Wikipedia, OpenSubtitles, TMDB (falls konfiguriert) und Bild-Hosts. Diese Anbieter sehen übliche Netzwerkinformationen wie deine IP-Adresse gemäß ihrer eigenen Datenschutzrichtlinien und erhalten niemals deine NAS-Zugangsdaten oder Dateipfade.",
+          p4Title: "4. iCloud-Synchronisation, Speicherung & Kontrolle",
+          p4Body: "Sofern aktiviert, synchronisiert iCloud deinen Wiedergabefortschritt (bis zu 50 Einträge) über deinen Apple Account. Du kannst Quellen entfernen, Caches leeren, Online-Dienste abschalten oder die App löschen. Das Entfernen einer Quelle löscht niemals Originaldateien auf deinem NAS.",
+          navSubs: "Abos & Bedingungen",
+          pSubTitle: "5. In-App-Käufe, Mira Pro Abonnements & Bedingungen",
+          pSubBody1: "Mira bietet optionale, automatisch verlängernde Mira Pro Abonnements (Monatlich und Jährlich, jeweils mit 7-tägiger kostenloser Testphase) sowie einen einmaligen Lifetime-Kauf für iPhone, iPad und Apple TV. Die Zahlung wird bei Kaufbestätigung (oder nach Ablauf der 7-tägigen Testphase) über deinen Apple Account abgerechnet.",
+          pSubBody2: "Abonnements verlängern sich automatisch, sofern die automatische Verlängerung nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums deaktiviert wird. Du kannst Abos jederzeit unter Einstellungen → Apple Account → Abonnements verwalten oder kündigen. Lifetime ist ein Einmalkauf ohne Verlängerung.",
+          pSubBody3: "Berechtigungen sowie dauerhafter Mira Pro Zugang für frühere Käufer (v1.0–1.1.5) werden lokal über Apple StoreKit 2 geprüft. Mira erhebt keine Zahlungsdaten und betreibt keinen Abrechnungsserver. Rückerstattungen erfolgen direkt über Apple (" + REFUND_LINK + "). Es gilt die " + EULA_LINK + ".",
+          p5Title: "6. Hosting & Kontakt",
+          p5Body: "Diese Seite wird über GitHub Pages ohne Werbe- oder Analyse-Tracker gehostet. Für den Besuch und öffentliche Issues gilt das " + GH_PRIVACY + ". Bei Datenschutzfragen erreichst du uns unter " + EMAIL_LINK + ".",
+          footerCopy: "© 2026 Mira Private Cinema"
+        },
+        fr: {
+          title: "Mira · Assistance & Politique de confidentialité",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "Assistance & Confidentialité",
+          heroSubtitle: "Lecteur cinéma NAS privé pour iPhone, iPad et Apple TV. Aucun compte requis, aucun suivi publicitaire.",
+          navSupport: "Assistance",
+          navPrivacy: "Confidentialité",
+          navEmail: "Contacter par e-mail",
+          navIssues: "Signaler un problème",
+          langLabel: "Langue :",
+          supportHeading: "Assistance utilisateur",
+          supportIntro: "Mira fonctionne sur iPhone, iPad et Apple TV et lit directement vos vidéos depuis vos partages SMB/NAS. Mira n'héberge aucun média et ne nécessite aucun compte Mira.",
+          s1Title: "Dossier partagé introuvable ?",
+          s1Body: "Autorisez l'accès au réseau local et vérifiez que le partage SMB est activé sur votre NAS. Saisissez l'adresse du serveur, connectez-vous avec un compte autorisé en lecture et sélectionnez le dossier à analyser.",
+          s2Title: "Mise en mémoire tampon ou saccades",
+          s2Body: "Ouvrez l'icône de statistiques dans le lecteur pour voir le débit SMB, le tampon d'avance et les images perdues. Un débit temporaire à 0 Mbit/s est normal lorsque le tampon est plein. Si le tampon baisse continuellement, vérifiez votre réseau et votre NAS.",
+          s3Title: "Corriger une affiche manquante ou un titre",
+          s3Body: "Mira prend en charge les affiches/NFO locaux, un catalogue hors ligne et la recherche multi-sources sans clé API. Effectuez un appui long sur une affiche ou ouvrez la fiche puis choisissez « Corriger l'affiche et la correspondance », ou utilisez la réparation IA dans Réglages → Centre IA.",
+          s4Title: "Contacter l'assistance",
+          s4Body: "Pour toute demande privée, question d'achat ou demande relative à la confidentialité, écrivez à " + EMAIL_LINK + ". Pour les bugs publics, ouvrez un ticket sur " + ISSUES_LINK + " avec votre version d'OS, version de Mira, appareil et étapes de reproduction. Ne publiez jamais de mots de passe, clés API ou chemins NAS.",
+          privacyHeading: "Politique de confidentialité",
+          privacyMeta: "Applicable à Mira 1.2+ · Mise à jour le 31 décembre 2026",
+          b1: "Aucun compte Mira",
+          b2: "Aucune vente de données",
+          b3: "Aucun suivi publicitaire",
+          b4: "IA sur l'appareil",
+          p1Title: "1. Médiathèque locale, identifiants et IA sur l'appareil",
+          p1Body1: "Mira utilise l'accès au réseau local pour découvrir et se connecter aux serveurs SMB que vous configurez. Vos identifiants NAS servent uniquement à vous authentifier sur votre serveur ; les mots de passe et jetons API optionnels sont stockés dans le trousseau Apple.",
+          p1Body2: "L'index de médiathèque, la progression, les préférences, les vignettes, les empreintes visuelles/audio et les images clés sont stockés localement. La classification, le nettoyage de titres par IA sur l'appareil (y compris Apple FoundationModels sur appareils compatibles), le contrôle qualité visuel et les recommandations s'exécutent localement sans jamais envoyer vos chemins NAS, votre audio brut ni vos mots de passe à Mira. Mira ne vend aucune donnée et ne pratique aucun suivi inter-apps.",
+          p2Title: "2. Cache de lecture, préférences et fonctions réseau local",
+          p2Body1: "Le cache de lecture optionnel chiffre temporairement les segments vidéo sur l'appareil à l'aide d'une clé éphémère en mémoire (jamais synchronisée sur le NAS ni sur iCloud) et peut être désactivé ou vidé à tout moment.",
+          p2Body2: "Le résumé conserve localement des vignettes récentes et extraits de sous-titres. La détection d'intro/outro stocke uniquement des empreintes sans audio brut. L'apprentissage de saut conserve au maximum 160 événements anonymisés sur 90 jours en local.",
+          p2Body3: "La synchronisation manuelle des empreintes écrit uniquement les identifiants d'œuvre, durées et empreintes dans le dossier NAS que vous choisissez. La Super Télécommande iPhone et la Salle de vote familiale communiquent uniquement sur votre réseau local sans jamais transmettre de mots de passe NAS.",
+          p3Title: "3. Requêtes en ligne optionnelles (métadonnées, affiches, sous-titres)",
+          p3Body: "Lorsque la recherche en ligne est activée, l'appareil n'envoie que les termes nécessaires (titre, année, saison/épisode, langue, identifiant média et jeton de service éventuel) vers Apple iTunes / Catalogue Apple TV, TVmaze, Bangumi, AniList, Douban, Wikipédia, OpenSubtitles, TMDB (si configuré) et les hébergeurs d'images. Ces services reçoivent les informations réseau usuelles (comme votre adresse IP) selon leurs propres politiques et ne reçoivent jamais vos identifiants ou chemins NAS.",
+          p4Title: "4. Synchronisation iCloud, conservation et contrôle",
+          p4Body: "Si activée, la synchronisation iCloud partage jusqu'à 50 entrées de progression via votre compte Apple. Vous pouvez supprimer des sources, vider les caches, désactiver les services en ligne ou supprimer l'app à tout moment. Retirer une source ne modifie ni ne supprime vos vidéos sur le NAS.",
+          navSubs: "Abonnements et conditions",
+          pSubTitle: "5. Achats intégrés, abonnements Mira Pro et conditions",
+          pSubBody1: "Mira propose des abonnements optionnels Mira Pro à renouvellement automatique (Mensuel et Annuel, chacun avec un essai gratuit de 7 jours) ainsi qu’un achat unique À vie sur iPhone, iPad et Apple TV. Le paiement est débité de votre compte Apple lors de la confirmation (ou à la fin de l’essai gratuit de 7 jours).",
+          pSubBody2: "Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période en cours. Vous pouvez gérer ou résilier votre abonnement à tout moment dans Réglages → Compte Apple → Abonnements. L’option À vie est un achat unique sans renouvellement.",
+          pSubBody3: "Les droits d’achat et l’accès permanent des anciens acheteurs (v1.0–1.1.5) sont vérifiés localement via Apple StoreKit 2. Mira ne collecte aucune donnée bancaire et n’exploite aucun serveur de facturation. Les remboursements sont gérés par Apple sur " + REFUND_LINK + ". L’utilisation est régie par le " + EULA_LINK + ".",
+          p5Title: "6. Hébergement et contact",
+          p5Body: "Ce site est hébergé sur GitHub Pages sans aucun traceur analytique ou publicitaire. Sa consultation relève du " + GH_PRIVACY + ". Pour toute demande liée à la confidentialité, contactez " + EMAIL_LINK + ".",
+          footerCopy: "© 2026 Mira Private Cinema"
+        },
+        ko: {
+          title: "Mira · 지원 및 개인정보 처리방침",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "사용자 지원 및 개인정보 처리방침",
+          heroSubtitle: "iPhone, iPad, Apple TV용 프라이빗 NAS 시네마 플레이어. 계정 불필요, 앱 간 광고 추적 없음.",
+          navSupport: "사용자 지원",
+          navPrivacy: "개인정보 처리방침",
+          navEmail: "이메일 문의",
+          navIssues: "문제 제보",
+          langLabel: "언어:",
+          supportHeading: "사용자 지원",
+          supportIntro: "Mira는 iPhone, iPad, Apple TV에서 사용자가 접근 권한을 가진 SMB/NAS 공유 영상을 직접 스트리밍합니다. 별도의 미디어를 호스팅하거나 Mira 계정을 요구하지 않습니다.",
+          s1Title: "공유 폴더가 보이지 않나요?",
+          s1Body: "로컬 네트워크 접근 권한을 허용하고 NAS에서 SMB 공유가 켜져 있는지 확인하세요. 서버 주소와 읽기 권한이 있는 NAS 계정으로 로그인한 뒤 스캔할 폴더를 선택하면 됩니다.",
+          s2Title: "재생 버퍼링 또는 끊김",
+          s2Body: "플레이어에서 통계 아이콘을 열어 실시간 SMB 수신 속도, 전방 버퍼, 드롭 프레임을 확인하세요. 버퍼가 가득 차면 수신 속도가 잠시 0 Mbps로 표시되는 것은 정상입니다. 버퍼가 계속 줄어들면 NAS 업로드 대역폭과 네트워크 상태를 점검하세요.",
+          s3Title: "누락된 포스터 및 제목 수정",
+          s3Body: "로컬 NAS 포스터/NFO, 오프라인 작품 사전, API 키 없는 멀티 소스 검색을 지원합니다. 포스터 카드를 길게 누르거나 상세 화면에서 '아트워크 및 일치 수정'을 선택하거나, 설정 → AI 라이브러리 센터에서 원탭 AI 복구를 실행할 수 있습니다.",
+          s4Title: "지원 문의",
+          s4Body: "개별 문의, 구매 지원 및 개인정보 요청은 " + EMAIL_LINK + " 로 이메일을 보내주세요. 공개 버그 제보는 OS 버전, Mira 버전, 기기 모델, 재현 단계와 함께 " + ISSUES_LINK + " 에 등록해 주세요. 비밀번호, API 키, NAS 주소는 공개하지 마세요.",
+          privacyHeading: "개인정보 처리방침",
+          privacyMeta: "적용 대상: Mira 1.2+ · 최종 업데이트: 2026년 12월 31일",
+          b1: "Mira 계정 불필요",
+          b2: "개인정보 판매 없음",
+          b3: "광고 추적 없음",
+          b4: "온디바이스 AI",
+          p1Title: "1. 로컬 라이브러리, 자격 증명 및 온디바이스 AI",
+          p1Body1: "Mira는 로컬 네트워크 권한을 사용하여 설정한 SMB 서버를 검색하고 연결합니다. NAS 로그인 정보는 본인 서버 인증에만 사용되며, 비밀번호와 선택적 API 토큰은 Apple 키체인에 안전하게 저장됩니다.",
+          p1Body2: "미디어 인덱스, 재생 기록, 환경설정, 썸네일, 영상·오디오 지문 및 스마트 스틸 컷은 모두 기기 내에 저장됩니다. 파일 분류, 온디바이스 AI 제목 정리(지원 기기의 Apple FoundationModels 포함), 화질 검사 및 추천 계산은 전적으로 기기 내에서 수행되며 NAS 경로나 원본 오디오, 자격 증명을 외부 서버로 전송하지 않습니다. Mira는 개인정보를 판매하거나 앱 간 추적을 수행하지 않습니다.",
+          p2Title: "2. 재생 캐시, 시청 설정 및 로컬 네트워크 기능",
+          p2Body1: "선택적 재생 캐시를 켜면 현재 프로세스 메모리에만 존재하는 임시 키로 암호화된 영상 조각을 기기에 저장하며(NAS 및 iCloud 미동기화), 설정에서 언제든 끄거나 삭제할 수 있습니다.",
+          p2Body2: "줄거리 요약은 최근 썸네일과 자막 일부를 기기 내에 저장하며, 오프닝/엔딩 감지는 원본 오디오 없이 지문만 저장합니다. 개인 건너뛰기 학습은 익명화된 최대 160건(최근 90일)만 로컬에 보관하며 언제든 삭제할 수 있습니다.",
+          p2Body3: "수동 지문 동기화는 사용자가 직접 지정한 NAS 폴더에 작품 ID, 재생 시간, 지문만 기록합니다. iPhone 슈퍼 리모컨과 가족 투표실은 로컬 네트워크 내에서만 통신하며 NAS 비밀번호를 전송하지 않습니다.",
+          p3Title: "3. 선택적 온라인 메타데이터, 포스터 및 자막 요청",
+          p3Body: "온라인 매칭·포스터·자막 검색이 활성화된 경우 검색에 필요한 정보(제목, 연도, 시즌/에피소드, 언어 설정, 미디어 ID 및 설정한 서비스 토큰)만 Apple iTunes / Apple TV 카탈로그, TVmaze, Bangumi, AniList, 더우반, 위키백과, OpenSubtitles, TMDB(설정 시) 및 이미지 호스트로 전송됩니다. 각 제공업체는 자체 정책에 따라 IP 등 기본 네트워크 정보를 처리하며 NAS 비밀번호나 내부 파일 경로는 전달되지 않습니다.",
+          p4Title: "4. iCloud 동기화, 보관 및 사용자 제어",
+          p4Body: "지원 환경에서 iCloud 동기화를 켜면 최근 이어보기 최대 50건의 재생 진행률이 Apple 계정을 통해 동기화됩니다. 설정에서 소스 제거, 캐시 삭제, 온라인 매칭 해제 및 권한 철회가 가능하며, 소스를 제거해도 NAS 원본 파일은 삭제되지 않습니다.",
+          navSubs: "구독 및 약관",
+          pSubTitle: "5. 앱 내 구입, Mira Pro 구독 및 이용약관",
+          pSubBody1: "Mira는 iPhone, iPad, Apple TV에서 사용할 수 있는 선택형 Mira Pro 자동 갱신 구독(월간·연간, 각 7일 무료 체험 포함) 및 일회성 평생 이용권을 제공합니다. 결제는 구매 확정 시(또는 7일 무료 체험 종료 시) Apple 계정으로 청구됩니다.",
+          pSubBody2: "현재 구독 기간 종료 최소 24시간 전에 자동 갱신을 해제하지 않으면 구독이 자동으로 갱신되며 종료 전 24시간 이내에 갱신 요금이 청구됩니다. 설정 → Apple 계정 → 구독에서 언제든 관리·해지할 수 있습니다. 평생 이용권은 자동 갱신이 없는 일회성 결제입니다.",
+          pSubBody3: "구매 권한 및 기존 유료 구매자(v1.0–1.1.5)의 영구 Mira Pro 혜택은 Apple StoreKit 2를 통해 기기 내에서 검증됩니다. Mira는 결제 카드 정보나 Apple 계정 자격 증명을 수집하지 않으며 별도 결제 서버를 운영하지 않습니다. 환불은 Apple(" + REFUND_LINK + ")에서 직접 처리되며, 이용약관은 " + EULA_LINK + "를 따릅니다.",
+          p5Title: "6. 웹사이트 호스팅 및 문의처",
+          p5Body: "본 사이트는 GitHub Pages에서 호스팅되며 제3자 분석·광고 추적기를 사용하지 않습니다. 사이트 이용 및 공개 이슈 등록에는 " + GH_PRIVACY + " 이 적용됩니다. 개인정보 관련 문의는 " + EMAIL_LINK + " 로 연락해 주세요.",
+          footerCopy: "© 2026 Mira Private Cinema"
+        },
+        es: {
+          title: "Mira · Soporte y Política de privacidad",
+          brand: "MIRA / PRIVATE CINEMA",
+          heroTitle: "Soporte y Privacidad",
+          heroSubtitle: "Reproductor de cine NAS privado para iPhone, iPad y Apple TV. Sin cuenta obligatoria ni rastreo entre apps.",
+          navSupport: "Soporte",
+          navPrivacy: "Privacidad",
+          navEmail: "Enviar correo",
+          navIssues: "Reportar error",
+          langLabel: "Idioma:",
+          supportHeading: "Soporte al usuario",
+          supportIntro: "Mira funciona en iPhone, iPad y Apple TV y reproduce vídeos directamente desde recursos SMB/NAS a los que tienes acceso. No aloja contenido ni requiere crear una cuenta de Mira.",
+          s1Title: "¿No encuentras tu carpeta compartida?",
+          s1Body: "Permite el acceso a la red local y comprueba que SMB esté activado en tu NAS. Introduce la dirección del servidor, inicia sesión con una cuenta con permiso de lectura y selecciona la carpeta a escanear.",
+          s2Title: "Cortes o almacenamiento en búfer",
+          s2Body: "Abre el icono de estadísticas en el reproductor para ver la velocidad SMB, el búfer y los fotogramas perdidos. Ver 0 Mbps cuando el búfer está lleno es normal. Si el búfer cae de forma continua, revisa tu red y el ancho de banda del NAS.",
+          s3Title: "Corregir pósteres faltantes o títulos",
+          s3Body: "Mira admite pósteres/NFO locales, catálogo sin conexión y búsqueda multiorigen sin clave API. Mantén pulsada cualquier carátula o abre los detalles y pulsa «Corregir carátula y coincidencia», o usa la reparación IA en Ajustes → Centro IA.",
+          s4Title: "Contacto de soporte",
+          s4Body: "Para consultas privadas, ayuda de compra o privacidad escribe a " + EMAIL_LINK + ". Para errores públicos abre un ticket en " + ISSUES_LINK + " indicando versión del sistema, versión de Mira, modelo y pasos para reproducirlo. Nunca publiques contraseñas, claves API ni rutas privadas.",
+          privacyHeading: "Política de privacidad",
+          privacyMeta: "Aplicable a Mira 1.2+ · Actualizado el 31 de diciembre de 2026",
+          b1: "Sin cuenta Mira",
+          b2: "No vendemos datos",
+          b3: "Sin rastreo publicitario",
+          b4: "IA en el dispositivo",
+          p1Title: "1. Biblioteca local, credenciales e IA en el dispositivo",
+          p1Body1: "Mira utiliza el permiso de red local para descubrir y conectarse a los servidores SMB que configures. Tus credenciales solo se usan para autenticarte en tu propio servidor; contraseñas y tokens API opcionales se guardan en el Llavero de Apple.",
+          p1Body2: "El índice, progreso, preferencias, miniaturas, huellas audiovisuales y fotogramas inteligentes permanecen en tu dispositivo. La clasificación, limpieza de títulos con IA en el dispositivo (incluido Apple FoundationModels en dispositivos compatibles), control de calidad visual y recomendaciones se ejecutan localmente sin enviar rutas NAS, audio original ni credenciales a Mira. Mira no vende datos personales ni realiza rastreo entre apps.",
+          p2Title: "2. Caché de reproducción, preferencias y funciones en red local",
+          p2Body1: "La caché de reproducción opcional cifra temporalmente segmentos en el dispositivo con una clave efímera en memoria (nunca sincronizada con NAS ni iCloud) y puede desactivarse o borrarse en cualquier momento.",
+          p2Body2: "El resumen guarda miniaturas recientes y fragmentos de subtítulos en local. La detección de intros guarda solo huellas sin audio original. El aprendizaje de saltos guarda hasta 160 eventos anonimizados (ventana de 90 días) localmente.",
+          p2Body3: "La sincronización manual de huellas escribe solo IDs, duraciones y huellas en la carpeta NAS elegida. El Control Remoto de iPhone y la Sala de Votación Familiar operan únicamente en red local y nunca transmiten contraseñas NAS.",
+          p3Title: "3. Solicitudes en línea opcionales (metadatos, pósteres y subtítulos)",
+          p3Body: "Cuando las consultas en línea están activadas, el dispositivo envía únicamente los datos de búsqueda necesarios (título, año, temporada/episodio, idioma, ID y token opcional configurado) a Apple iTunes / Catálogo Apple TV, TVmaze, Bangumi, AniList, Douban, Wikipedia, OpenSubtitles, TMDB (si está configurado) y servidores de imágenes. Estos proveedores reciben datos habituales de red (como la IP) según sus propias políticas y nunca reciben tus credenciales ni rutas privadas del NAS.",
+          p4Title: "4. Sincronización con iCloud, conservación y control",
+          p4Body: "Si está habilitado, iCloud sincroniza el progreso (hasta 50 elementos recientes) mediante tu Cuenta de Apple. Puedes eliminar fuentes, borrar cachés, desactivar búsquedas en línea o eliminar la app en cualquier momento. Quitar una fuente nunca borra tus vídeos del NAS.",
+          navSubs: "Suscripciones y términos",
+          pSubTitle: "5. Compras dentro de la app, suscripciones Mira Pro y términos",
+          pSubBody1: "Mira ofrece suscripciones opcionales auto-renovables Mira Pro (Mensual y Anual, cada una con prueba gratuita de 7 días) y una compra única de por vida para iPhone, iPad y Apple TV. El pago se carga a tu Cuenta de Apple al confirmar la compra (o al finalizar la prueba gratuita de 7 días).",
+          pSubBody2: "Las suscripciones se renuevan automáticamente salvo que desactives la renovación al menos 24 horas antes de finalizar el periodo actual. Puedes gestionar o cancelar en cualquier momento en Ajustes → Cuenta de Apple → Suscripciones. La opción de por vida es un pago único sin renovaciones.",
+          pSubBody3: "Los derechos de compra y el acceso permanente de compradores anteriores (v1.0–1.1.5) se verifican localmente mediante Apple StoreKit 2. Mira no recopila datos de tarjetas ni credenciales de Apple y no opera servidores de cobro. Los reembolsos se gestionan directamente con Apple en " + REFUND_LINK + ". El uso se rige por el " + EULA_LINK + ".",
+          p5Title: "6. Alojamiento y contacto",
+          p5Body: "Este sitio está alojado en GitHub Pages y no utiliza rastreadores publicitarios ni analítica de terceros. Su uso se rige por la " + GH_PRIVACY + ". Para consultas de privacidad contáctanos en " + EMAIL_LINK + ".",
+          footerCopy: "© 2026 Mira Private Cinema"
+        }
+      };
+
+      const buttons = Array.from(document.querySelectorAll(".lang-btn"));
+
+      function normalizeLang(raw) {
+        if (!raw) return "en";
+        const key = raw.trim();
+        if (T[key]) return key;
+        const lower = key.toLowerCase();
+        if (lower.startsWith("zh-hant") || lower.startsWith("zh-tw") || lower.startsWith("zh-hk")) return "zh-Hant";
+        if (lower.startsWith("zh")) return "zh-Hans";
+        if (lower.startsWith("ja")) return "ja";
+        if (lower.startsWith("de")) return "de";
+        if (lower.startsWith("fr")) return "fr";
+        if (lower.startsWith("ko")) return "ko";
+        if (lower.startsWith("es")) return "es";
+        return "en";
+      }
+
+      function applyLang(code, persist) {
+        const lang = normalizeLang(code);
+        const dict = T[lang] || T.en;
+        document.documentElement.lang = lang;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const k = el.getAttribute("data-i18n");
+          if (dict[k] !== undefined) {
+            el.innerHTML = dict[k];
+          }
+        });
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
+        });
+        if (persist) {
+          try { localStorage.setItem("mira_support_lang", lang); } catch (_) {}
+        }
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const lang = btn.getAttribute("data-lang");
+          applyLang(lang, true);
+          try {
+            const url = new URL(window.location.href);
+            if (lang === "en") {
+              url.searchParams.delete("lang");
+            } else {
+              url.searchParams.set("lang", lang);
+            }
+            window.history.replaceState(null, "", url.toString());
+          } catch (_) {}
+        });
+      });
+
+      // Default to English unless explicitly requested via ?lang= or a prior manual selection.
+      let initial = "en";
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const paramLang = params.get("lang");
+        const saved = localStorage.getItem("mira_support_lang");
+        if (paramLang) {
+          initial = normalizeLang(paramLang);
+        } else if (saved && T[saved]) {
+          initial = saved;
+        }
+      } catch (_) {}
+      applyLang(initial, false);
+    })();
+  </script>
+</body>
+</html>
